@@ -7,7 +7,7 @@ return {
 
     fg = "#e4f6dc",
 
-    red = "#5e0910",
+    red = "#5c0d10",
     orange = "#873625",
     yellow = "#9e7523",
     green = "#008529",
